@@ -1,0 +1,15 @@
+{
+  "name": "esther_cypressclass",
+  "version": "1.0.0",
+  "description": "Teaching esther about cypress",
+  "license": "ISC",
+  "author": "Opeyemi and esther",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^15.11.0"
+  }
+}
